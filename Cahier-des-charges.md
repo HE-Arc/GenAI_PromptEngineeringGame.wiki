@@ -1,4 +1,4 @@
-# Cahier des charges — Jeu de prompt engineering
+# Cahier des charges du jeu de prompt engineering
 
 ## Contexte
 
@@ -7,8 +7,8 @@ le sujet écrit un prompt en une ligne, obtient un résultat approximatif, et co
 modèle est faible. Le problème est presque toujours ailleurs : un prompt sans contexte,
 sans rôle, sans consigne de format.
 
-Le jeu existe déjà — Django + Vite, ouvert sur le réseau local, jouable depuis un
-téléphone — et son principe tient : afficher une cible, laisser chacun écrire un prompt,
+Le jeu existe déjà (Django + Vite, ouvert sur le réseau local, jouable depuis un
+téléphone), et son principe tient : afficher une cible, laisser chacun écrire un prompt,
 laisser le modèle répondre, noter la proximité entre la réponse obtenue et la cible sur
 10. Dix manches, un classement final. Le jeu mesure donc déjà quelque chose de réel, la
 capacité à mettre en œuvre ce qui fait la qualité d'un prompt.
@@ -87,7 +87,7 @@ commentaire : sur un téléphone, un champ libre à chaque prompt fait abandonne
 - Le prompt suivant s'affiche dès que tous les joueurs **connectés** ont noté le prompt
   précédent. L'admin peut forcer l'avance.
 - **Le classement est masqué pendant toute la phase de notation** : ni score, ni prompt, ni
-  réponse dans le flux, pour personne. Les noms, eux, restent — c'est la liste de classe, et
+  réponse dans le flux, pour personne. Les noms, eux, restent : c'est la liste de classe, et
   levoir ne dit rien du prompt de qui que ce soit. Ce sont les scores qui font la fuite :
   je connais mon propre score du tour, et s'il est le seul absent de la colonne, il
   désigne ma ligne. Le prix est l'absence de tension pendant la notation ; le gain est une
@@ -147,7 +147,7 @@ retirées au sort.
   revient est retrouvé par son jeton. Toute avance de phase compte les joueurs connectés.
 - **Hors ligne** : le jeu tourne sans clé d'API. Le modèle devient un écho, le jury devient
   un chevauchement de mots, et l'écran le dit explicitement. Jouable de bout en bout, pas
-  classable — et ce n'est pas la faute du prompt.
+  classable, et ce n'est pas la faute du prompt.
 - **Contenus en données** : questions du QCM, cibles, barèmes de notation vivent dans des
   fichiers de contenu, jamais dans la logique.
 - **Une prise par joueur et par phase.** Une reconnexion ne rejoue rien et ne double rien.
@@ -163,7 +163,7 @@ retirées au sort.
    notes humaines dans une bande de ±3 : la qualité d'un prompt ne dépend pas du niveau de
    ses cornotes.
 4. **Supprimer le biais de dénotation.** L'anonymat est un choix d'admin par partie, et il
-   est réellement tenu — ce qui impose de masquer le classement pendant la notation.
+   est réellement tenu, ce qui impose de masquer le classement pendant la notation.
 5. **Rendre la seconde partie évidente.** Une relance avec les mêmes joueurs, avec ou sans
    didacticiel, pour pratiquer immédiatement après un cours.
 

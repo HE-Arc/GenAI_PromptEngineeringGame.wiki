@@ -1,4 +1,4 @@
-# GenAI — Jeu de prompt engineering
+# GenAI, jeu de prompt engineering
 
 Jeu de classe pour apprendre le prompt engineering en jouant. Une cible s'affiche,
 chacun écrit un prompt pour l'obtenir, le modèle répond, et le groupe évalue les prompts
@@ -6,9 +6,9 @@ les uns des autres.
 
 ## Le projet
 
-- **[Cahier des charges](Cahier-des-charges.md)** — le contexte, les règles de jeu, le barème
+- **[Cahier des charges](Cahier-des-charges.md)** : le contexte, les règles de jeu, le barème
   et les objectifs. C'est la référence : le code la suit, elle ne le décrit pas après coup.
-- **[Code et installation](https://github.com/HE-Arc/GenAI_PromptEngineeringGame)** — le
+- **[Code et installation](https://github.com/HE-Arc/GenAI_PromptEngineeringGame)** : le
   dépôt. `README.md` couvre le lancement, les règles d'une manche et les tests.
 
 ## En une phrase
