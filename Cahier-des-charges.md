@@ -58,9 +58,13 @@ partie comme les cibles.
 - La partie démarre seule dès que tous les joueurs **connectés** ont répondu aux huit
   questions. L'admin peut forcer le passage à tout moment.
 - Le score du QCM est affiché et classé à la fin du didacticiel, puis **n'entre pas** dans le
-  classement de la partie. Un joueur rejoint en retard, ou une partie relancée sans
-  didacticique, ne doit pas être pénalisé par un score qu'il n'a pas eu l'occasion de
-  faire.
+  classement de la partie. Une partie relancée sans didacticiel ne doit pas pénaliser qui n'a
+  pas eu l'occasion de faire le QCM.
+- **La liste des joueurs est figée au lancement.** Une fois la partie commencée, l'arrivée
+  d'un nouveau joueur est refusée : il aurait manqué le didacticiel et tous les tours déjà
+  joués, et il pèserait sur un classement qu'il n'a pas eu la chance de construire. Quelqu'un
+  qui se reconnecte n'est pas un nouvel arrivant : il est retrouvé par son jeton, et le retour
+  est le chemin normal.
 
 ### 3. Rédaction
 
