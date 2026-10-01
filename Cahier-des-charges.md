@@ -52,11 +52,26 @@ sert un rôle, que change une consigne de format, pourquoi un prompt trop court 
 Les huit questions et leur ordre sont identiques pour tout le monde, tirés une fois par
 partie comme les cibles.
 
-- Le joueur répond, reçoit la bonne réponse et son explication, puis passe à la suivante.
-- Le didacticiel bloque la partie : aucun joueur ne peut écrire un prompt tant qu'il n'a pas
-  répondu aux huit questions.
-- La partie démarre seule dès que tous les joueurs **connectés** ont répondu aux huit
-  questions. L'admin peut forcer le passage à tout moment.
+- **Une question à la fois, avec un compte à rebours de 15 secondes.** Les quinze secondes
+  sont une horloge partagée : tout le monde voit la même question, compte le même temps, et la
+  révélation tombe au même instant pour tout le monde. Un compte à rebours par joueur
+  produirait un élève qui répond en deux secondes et regarde treize secondes d'écran verrouillé
+  pendant que les autres jouent.
+- **On ne sait pas si l'on a juste avant la fin du chrono.** Le joueur choisit, l'écran se
+  verrouille, et rien ne dit si c'est bon. La révélation arrive à la fin des quinze secondes.
+  C'est le suspense qui fait la question, et il disparaît entièrement si l'on répond
+  « juste » ou « faux » en direct.
+- **Une question non ratée est close par l'échéance.** Passé quinze secondes, le serveur
+  refuse la réponse. Le joueur qui n'a pas cliqué n'a rien, et c'est tout : il n'est pas bloqué,
+  et il ne bloque personne.
+- **L'admin décide du passage à la question suivante.** Le chronomètre ne fait qu'ouvrir et
+  fermer la fenêtre de réponse ; il ne fait pas avancer la partie. Après la révélation,
+  l'admin prend le temps qu'il veut, commente, et presse « question suivante ». Un tour se
+  commente, donc personne ne décide à la place de l'animateur, pas même une horloge. Le même
+  bouton referme la question en cours quand il est pressé avant l'échéance, pour passer plus
+  vite quand la classe a compris.
+- Après la huitième révélation, le même bouton ouvre la partie. Le didacticiel bloque donc
+  l'écriture des prompts, mais il ne se termine jamais tout seul.
 - Le score du QCM est affiché et classé à la fin du didacticiel, puis **n'entre pas** dans le
   classement de la partie. Une partie relancée sans didacticiel ne doit pas pénaliser qui n'a
   pas eu l'occasion de faire le QCM.
@@ -64,7 +79,8 @@ partie comme les cibles.
   d'un nouveau joueur est refusée : il aurait manqué le didacticiel et tous les tours déjà
   joués, et il pèserait sur un classement qu'il n'a pas eu la chance de construire. Quelqu'un
   qui se reconnecte n'est pas un nouvel arrivant : il est retrouvé par son jeton, et le retour
-  est le chemin normal.
+  est le chemin normal. Il retombe sur la question en cours, verrouillée s'il y a déjà
+  répondu.
 
 ### 3. Rédaction
 
