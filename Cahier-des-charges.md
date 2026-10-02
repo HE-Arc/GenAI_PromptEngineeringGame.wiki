@@ -149,9 +149,6 @@ retirées au sort.
   quelqu'un qui compte les arrivées ; il retire le biais visuel, qui est le but.
 - **Présence** : portée par le flux temps réel lui-même, jamais stockée. Un joueur qui
   revient est retrouvé par son jeton. Toute avance de phase compte les joueurs connectés.
-- **Hors ligne** : le jeu tourne sans clé d'API. Le modèle devient un écho, le jury devient
-  un chevauchement de mots, et l'écran le dit explicitement. Jouable de bout en bout, pas
-  classable, et ce n'est pas la faute du prompt.
 - **Contenus en données** : questions du QCM, cibles, barèmes de notation vivent dans des
   fichiers de contenu, jamais dans la logique.
 - **Une prise par joueur et par phase.** Une reconnexion ne rejoue rien et ne double rien.
@@ -169,15 +166,12 @@ retirées au sort.
 4. **Supprimer le biais de dénotation.** L'anonymat est un choix d'admin par partie, et il
    est réellement tenu, ce qui impose de masquer le classement pendant la notation.
 5. **Rendre la seconde partie évidente.** Une relance avec les mêmes joueurs, avec ou sans
-   didacticiel, pour pratiquer immédiatement après un cours.
+   didacticiel.
+6. **Tenir sur un téléphone, debout.** Une prise par joueur et par phase, un écran lisible sans
+  zoom, et la progression de la partie visible en continu.
 
 ## Objectifs secondaires
 
-- **Réutiliser le socle existant** plutôt que le réécrire : mêmes cibles, même modèle de
-  données, même transport temps réel, mêmes tests. Le CDC décrit une évolution du jeu, pas
-  un nouveau jeu.
-- **Tenir sur un téléphone, debout.** Une prise par joueur et par phase, un écran lisible sans
-  zoom, et la progression de la partie visible en continu.
 - **Ne jamais bloquer la séance.** Un joueur qui décroche n'arrête pas la partie ; l'admin
   avance quand il le décide, à n'importe quelle phase.
 - **Rester jouable sans clé d'API.** Le mode de repli local est conservé, y compris pour
