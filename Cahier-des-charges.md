@@ -7,26 +7,10 @@ le sujet écrit un prompt en une ligne, obtient un résultat approximatif, et co
 modèle est faible. Le problème est presque toujours ailleurs : un prompt sans contexte,
 sans rôle, sans consigne de format.
 
-Le jeu existe déjà (Django + Vite, ouvert sur le réseau local, jouable depuis un
-téléphone), et son principe tient : afficher une cible, laisser chacun écrire un prompt,
-laisser le modèle répondre, noter la proximité entre la réponse obtenue et la cible sur
+Nous proposons un concept de jeu : afficher une réponse à reproduire, laisser chacun écrire un prompt,
+utiliser un modèle pour répondre, noter la proximité entre la réponse obtenue et la réponse cible sur
 10. Dix manches, un classement final. Le jeu mesure donc déjà quelque chose de réel, la
 capacité à mettre en œuvre ce qui fait la qualité d'un prompt.
-
-Trois manques bloquent cet objectif en séance.
-
-**Le jeu démarre avant que les élèves sachent quoi chercher.** Les cibles sont tirées au
-sort, donc un élève qui n'a jamais vu les notions joue au hasard pendant dix tours. Sa note
-ne mesure pas son niveau, elle mesure le sujet qui lui est tombé. Le didactique arrive trop
-tart, quand il ne peut plus rien réparer.
-
-**Le jeu ne note que le résultat, jamais le prompt.** Un prompt peut obtenir 10/10 en
-contournant l'exercice : demander la cible outright, ou la deviner. À l'inverse, un prompt
-remarquable qui rate sa cible est indiscernable d'un prompt paresseux. Le jury actuel regarde
-la sortie, il ne regarde jamais la méthode.
-
-**Le seul juge est le modèle.** Personne d'autre ne seprononce. Un cours learns en se
-discutant entre pairs, pas en attendant le verdict d'une API.
 
 ## Le jeu
 
@@ -34,8 +18,8 @@ Une partie, un didacticiel, dix tours, un classement.
 
 ```
 lobby ──▶ didacticiel ──▶ ┌─ tour 1 ─┐
-          (QCM, 8 questions) │        │
-                            ▼        │
+          (QCM)           │          │
+                          ▼          │
                      rédaction ──▶ notation ──▶ résumé ──▶ (tour suivant)
                                                             └─▶ classement final
 ```
