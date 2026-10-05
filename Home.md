@@ -8,6 +8,8 @@ les uns des autres.
 
 - **[Cahier des charges](./Cahier-des-charges)** : le contexte, les règles de jeu, le barème
   et les objectifs. C'est la référence : le code la suit, elle ne le décrit pas après coup.
+- **[Catégories de questions](./Categories)** : les huit leviers de prompt engineering sur
+  lesquels les questions sont classées, et le projet de banque qui en découle.
 - **[Code et installation](https://github.com/HE-Arc/GenAI_PromptEngineeringGame)** : le
   dépôt. `README.md` couvre le lancement, les règles d'une manche et les tests.
 
