@@ -4,124 +4,158 @@ Les questions du jeu sont classées par **levier de prompt engineering** : une c
 est une compétence à acquérir, et le sujet du monde réel n'en est que la variante.
 
 Un levier se rejoue. Les questions 2 et 27 peuvent porter sur la même compétence et sur
-deux documents différents — l'une sur un mail, l'autre sur du code. Un joueur qui a
+deux documents différents : l'une sur un mail, l'autre sur du code. Un joueur qui a
 compris « l'ancrage » se sert donc de cette compréhension toute la partie, sur des
 matières qu'il ne reverra plus. C'est ce qui fait la progression : une compétence se
 renforce en se réappliquant, pas en se rejouant à l'identique.
 
-Chaque catégorie est présentée avec un exemple rédigé et expliqué, pour qu'on voie le
-mécanisme à l'œuvre sur un cas réel.
+Chaque catégorie est présentée avec un exemple concret : le prompt envoyé, ce que le
+modèle renvoie, et ce qu'il faut ajouter dans le prompt pour obtenir autre chose.
 
 Le didacticiel n'utilise que les catégories 1, 2, 3, 4 et 7, celles qui suffisent à
 un premier passage. Les autres n'apparaissent qu'en jeu.
 
 ## 1. Contexte manquant
 
-Ce que le modèle **ne peut pas deviner** et qu'il choisit à votre place si vous ne le
-dites pas : le public, le niveau, l'usage, ce qu'on a déjà tenté, ce qu'on a le droit
-d'utiliser.
+Le modèle ne sait pas ce que vous ne lui dites pas. Il ne pose pas de question, il
+suppose, et il suppose juste en moyenne.
 
-Une demande d'une ligne n'est pas courte, elle est muette : elle nomme un sujet et
-laisse tout le reste implicite. Le modèle ne pose pas de question de clarification, il
-suppose — et il suppose juste en moyenne.
+*Exemple.* Un mail annonce à un client que sa livraison aura deux jours de retard.
+Vous écrivez « Résume ce mail. », et le modèle renvoie cinq lignes qui gardent le nom du
+fournisseur, le numéro de commande et le montant de l'avoir. Pour vous, ce résumé est
+parfait. Envoyé au client, il est catastrophique : vous venez de rappeler un fournisseur
+en faute et de lui montrer un avoir.
 
-*Exemple.* « Résume ce mail » produit quatre lignes dans le registre d'un échange entre
-collègues, mentions nom et pièce jointe comprises, sans que rien n'ait été raté. Le même
-mail destiné à un dossier externe demande trois informations de plus — le
-destinataire, le degré de formalism attendu, ce qui doit disparaître — et aucune des
-trois ne se déduit du texte.
+Il manquait trois informations : pour qui est ce résumé, et ce qui doit disparaître.
+
+> Résume ce mail en trois points pour mon client. Ne cite ni le fournisseur ni le
+> montant de l'avoir, et termine par la nouvelle date de livraison.
+
+Même demande, deux phrases plus longue. On sait maintenant à qui ça s'adresse, et on sait
+ce qui sort du résumé.
 
 ## 2. Rôle et point de vue
 
-Un rôle ne dit pas quel ton employer, il dit **depuis quel poste on parle**. Le modèle
-ne change pas de vocabulaire, il change de sélection : ce qui entre dans le point de
-vue est jugé pertinent, le reste passe pour du bruit.
+Un rôle ne dit pas quel ton employer, il dit **qui parle** et donc ce qui compte.
+Changer de rôle ne change pas les mots employés, ça change ce que le modèle garde.
 
-*Exemple.* Le même paragraphe de compte rendu rendu par un chef de projet et par un
-journaliste garde les mêmes mots et pas la même moitié. Le chef de projet retient les
-échéances et les risques ; le journaliste retient le quantifiable et écarte le
-procédural. Changer de rôle, c'est donc changer de tri dans la même phrase.
+*Exemple.* Le même paragraphe : « La migration a pris trois jours de plus que prévu. La
+cause principale est un test de charge qui n'avait pas été lancé avant la bascule. Ce test
+sera ajouté au processus de release dès le mois prochain. »
+
+> Tu es chef de projet. Résume ce paragraphe en deux points pour ton équipe.
+
+Le retard passe en une ligne, parce que l'équipe connaît déjà le calendrier. Le reste
+des deux points va au test de charge et à la correction du processus, parce que c'est
+ceux-là qu'elle peut agir.
+
+> Tu es journaliste. Résume ce paragraphe pour tes lecteurs.
+
+Trois jours de retard et sa cause : c'est l'information. Le processus de release
+disparaît, personne en dehors de l'entreprise n'a de raison de le savoir.
+
+Même texte, même longueur, moitié différente. Ce qui change n'est pas la façon de parler,
+c'est ce que le modèle considère comme important.
 
 ## 3. Objectif, contrainte, format
 
-Un objectif dit où l'on veut arriver ; une contrainte dit ce que la réponse a le droit
-de faire. Ils ne se jugent pas de la même manière : l'objectif sur l'effet obtenu chez
-le lecteur, la contrainte sans lire.
+C'est la catégorie qui rend le résultat **vérifiable**. Une consigne de forme se
+contrôle sans lire la réponse.
 
-C'est la catégorie qui rend le résultat **mesurable**. Trois puces, une par ligne, se
-vérifient en comptant ; un style « clair » ne se vérifie pas.
+*Exemple.* « Explique la photosynthèse » donne un paragraphe de huit lignes : définitions
+d'abord, puis l'équation chimique. Pour un élève de collège, c'est illisible, et rien dans
+la réponse ne le signale.
 
-*Exemple.* « Explique la photosynthèse » rend un texte que deux élèves ne liront pas de
-la même façon. « Explique la photosynthèse pour un élève de collège, en trois étapes
-numérotées, sans développement » rend une réponse dont on peut juger la forme sans la
-lire : on compte les étapes. C'est le seul critère qui survive à une notation croisée
-entre joueurs qui n'ont ni le même niveau ni le même vocabulaire.
+> Explique la photosynthèse à un élève de collège, en trois étapes numérotées, sans
+> développement et sans formule.
+
+Trois étapes, aucune formule, aucun développement. On peut donner une note sans lire, et
+deux joueurs peuvent être comparés ligne à ligne, ce qui n'était pas possible avec la
+première version.
 
 ## 4. L'exemple (few-shot)
 
-La forme la plus économique de précision : il dit ce que tu veux sans avoir à écrire la
-règle générale qui le décrit. Son coût est connu — un exemple mal choisi sera imité à
-l'identique, jusqu'à ses défauts — donc il se place **après** la consigne, jamais à sa
+L'exemple est la façon la plus courte de dire ce qu'on veut, parce qu'il montre le
+résultat attendu au lieu de décrire la règle. Il se place après la consigne, jamais à sa
 place.
 
-*Exemple.* « Fais-moi un graphique comme celui de la figure 3 » n'est pas un prompt :
-la figure 3 n'est pas dans la conversation, le modèle ne l'a jamais vue, il invente une
-silhouette plausible. L'image donnée plus les axes nommés, l'unité et le format
-demandé transmettent exactement la même information par un canal que le texte ne peut
-pas emprunter.
+*Exemple.* Vous voulez refaire un graphique en courbes, abscisses en temps, ordonnées en
+température. Vous écrivez « Reproduis le graphique de la figure 3. », et le modèle
+renvoie un graphique qui ressemble à ce qu'un graphique de température ressemble
+d'habitude. Il n'a jamais vu la figure 3, il n'a jamais vu aucune image, il a produit ce
+qui lui sembla le plus plausible : axes inversés, unité différente, échelle absente.
+
+Il faut donc joindre l'image et nommer ce que le texte ne peut pas transmettre :
+
+> Voici la figure 3. Reproduis ce graphique avec les mêmes axes et la même unité. Les
+> abscisses sont en minutes et les ordonnées en degrés Celsius.
+
+Le coût : un exemple qui n'est pas ce qu'on veut est imité tel quel, défauts compris. Il
+vaut mieux une consigne claire et un exemple correct qu'un exemple seul.
 
 ## 5. Ancrage et non-invention
 
-Ce que le modèle doit **s'interdire** : sortir une information absente de la source
-fournie. Un modèle complète un silence, il ne le signale pas.
+Un modèle ne signale pas ce qu'il complète. Il comble le silence, et il le fait sans
+préciser que c'est un silence.
 
-*Exemple.* « Corrige ce code » sur un extrait qui emploie une bibliothèque inconnue
-produit une correction qui compile et qui appelle une fonction inexistante dans la
-version installée. « Corrige ce code en n'utilisant que les fonctions déjà importées
-dans le fichier, et signale toute API dont tu n'es pas sûr qu'elle existe » transforme
-une erreur silencieuse en une liste de points à vérifier.
+*Exemple.* Un bout de code appelle une fonction qui n'existe que dans une version
+récente de la bibliothèque. Vous écrivez « Corrige ce code », et le modèle renvoie une
+correction qui appelle encore cette fonction, avec un commentaire qui explique
+clairement le problème. Le code compile chez le modèle, il ne compile pas chez vous.
+
+> Corrige ce code sans utiliser d'autres fonctions que celles déjà importées dans le
+> fichier. S'il te faut une fonction qui n'y est pas, signale-la au lieu de l'appeler.
+
+L'erreur devient visible au lieu d'être silencieuse. C'est tout l'intérêt de la
+consigne : déplacer le doute vers le lecteur.
 
 ## 6. Vérification et contradiction
 
-Faire **détecter** l'erreur au lieu de la subir. La question devient : qu'est-ce qui,
-dans la sortie, est vérifiable, et comment le demander ?
+Faire vérifier par le modèle, ou le faire contredire par lui-même. C'est la seule façon
+d'attraper une erreur qui a l'air certaine.
 
-C'est la catégorie qui confronte le modèle à son propre résultat, et elle a une
-conséquence de jeu particulière : un modèle qui se trompe avec assurance enseigne la
-mauvaise leçon : le joueur qui a douté à raison se fait tort tort, et le joueur qui a
-accepté sans vérifier se sent illusions.
+*Exemple.* Compter les lettres « r » dans *strawberry*. Le modèle répond 3. Il y en a 4.
 
-*Exemple.* Compter les « r » de *strawberry*. La réponse est fausse, et fausse d'un
-seul chiffre : c'est le cas typique où une personne vérifie et où un modèle qui se
-trompe donne raison à celui qui ne vérifie pas. Demander « compte, puis recompte par
-une autre méthode et signale un désaccord » rend l'erreur visible même quand le
-résultat est juste.
+Le piège n'est pas l'erreur, c'est son assurance : le joueur qui avait douté se trouve
+avoir tort, et le joueur qui avait accepté se trouve avoir raison. Les deux apprennent
+la même leçon, et c'est la mauvaise.
+
+> Compte les « r » de strawberry. Compte-les ensuite en syllabes et compare les deux
+> résultats. Si tu n'obtiens pas le même nombre, dis lequel te semble juste et pourquoi.
+
+Le modèle vérifie et se trompe, ou il vérifie et se reprend. Dans les deux cas l'erreur
+ne passe plus inaperçue, et l'exercice vaut quelque chose.
 
 ## 7. Post-prompt
 
-Le deuxième tour. La réponse obtenue est une **entrée**, pas un verdict : on relit, on
-nomme ce qui manque, on l'ajoute. C'est le seul moment où l'on voit l'écart entre ce que
-le prompt voulait et ce que le modèle a compris.
+La réponse obtenue est le **point de départ**, pas le verdict. On relit, on repère ce qui
+manque, on corrige ce point, et on ne touche pas au reste.
 
-*Exemple.* Le graphique est juste mais la palette est illisible. « Refais-le avec des
-couleurs pastel contrastées, et assure-toi que les deux courbes restent distinguables
-en niveaux de gris » corrige un point sans reprendre ce qui marchait. Réécrire le prompt
-initial en plus long, lui, repart de zéro et perd le travail correct.
+*Exemple.* Le graphique est bon, la palette ne l'est pas : deux couleurs pastel trop
+proches, illisibles en projection.
+
+> Le graphique est bon, ne le refais pas. Change seulement les couleurs : fond clair, deux
+> couleurs pastel contrastées, et vérifie que les deux courbes restent distinguables une
+> fois imprimées en niveaux de gris.
+
+Un point corrigé, tout le reste intact. Le réflexe à éviter, c'est de tout réécrire en
+plus long : on repart de zéro et on perd ce qui marchait déjà.
 
 ## 8. Décomposition et méta-prompt
 
-Demander au modèle de **planifier**, ou d'évaluer à votre place : découper une tâche
-complexe, produire un quiz sur un document, jouer le professeur.
+Demander au modèle de découper le travail, ou d'évaluer à votre place. Le modèle change
+de rôle : il ne produit plus la réponse, il la structure.
 
-Le levier change de nature : le modèle cesse d'être l'outil qui produit et devient celui
-qui structure. C'est la catégorie la plus exigeante, parce qu'un mauvais découpage
-produit une réponse inutilisable, et que l'élève ne voit pas que le découpage était le
-problème.
+*Exemple.* Un cours de quarante pages, six chapitres, dont un de quinze pages. Vous
+écrivez « Fais un QCM de dix questions sur ce cours », et vous obtenez dix questions sur
+le chapitre 1, parce que c'est le plus long et que le modèle a de quoi les remplir.
 
-*Exemple.* « Fais un quiz sur ce cours » choisit huit questions sur le chapitre 1,
-parce que c'est le plus long. « Résume chaque partie séparément, puis génère un QCM de
-cinq questions par partie avec le corrigé » change ce qui est couvert : la matière
-courte, mal représentée par un tirage direct, y entre enfin.
+> Résume chaque chapitre séparément, cinq lignes maximum par résumé. Puis construis, à
+> partir de ces six résumés, un QCM de dix questions avec le corrigé.
+
+Cette fois le QCM porte sur les six chapitres, y compris celui qui ne fait que deux
+pages. Les résumés restent lisibles et contrôlables : si le découpage est mauvais, on le
+voit sur les résumés, avant le QCM.
 
 ## Ce que le jeu doit faire apparaître
 
@@ -135,11 +169,11 @@ sans répétition.
 
 ## Points ouverts
 
-- **« Honnêteté de la réponse »** — demander au modèle de signaler son doute plutôt que
+- **« Honnêteté de la réponse »** : demander au modèle de signaler son doute plutôt que
   de combler le vide est un cas particulier de la catégorie 5, mais assez distinct pour
   mériter sa place. Si elle sort, la catégorie 5 passe à quatre questions et le total
   reste à quarante.
-- **Le tirage** — `quiz.py` tire aujourd'hui un échantillon de huit questions dans la
+- **Le tirage** : `quiz.py` tire aujourd'hui un échantillon de huit questions dans la
   banque. Passé quarante, ce code tirerait huit questions sur quarante au hasard, et
   trente-deux resteraient invisibles pour toute une partie. Un raccourcissement du
   didacticiel ou une banque par round restent à trancher avant d'écrire les questions.
