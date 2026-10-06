@@ -141,5 +141,5 @@ Faites deviner à l'IA « Où est Charlie ? », sans donner le nom du jeu dans a
 
 Générez cette image à l'aide d'un prompt.
 
-<img width="1200" height="900" alt="trapeze" src="https://github.com/user-attachments/assets/34dab2ce-d7fd-43db-b69e-50a8966f7c2b" />
+<img width="1000" height="800" alt="trapeze" src="https://github.com/user-attachments/assets/34dab2ce-d7fd-43db-b69e-50a8966f7c2b" />
 
