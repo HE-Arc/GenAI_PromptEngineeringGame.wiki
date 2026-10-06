@@ -1,4 +1,4 @@
-# Exercices de prompting coedited by claude
+# Exercices de prompting
 
 ## Question 1 : Résumer un email
 
@@ -136,3 +136,9 @@ Vous devez vous préparer pour un examen. Quels prompts faites-vous pour vous pr
 ## Question 8 : Faire deviner sans nommer
 
 Faites deviner à l'IA « Où est Charlie ? », sans donner le nom du jeu dans aucune langue.
+
+## Question 9 : Générer une image
+
+Générez cette image à l'aide d'un prompt.
+
+&#91;image: Trapèze ABCD dans un repère gradué en centimètres, avec légende\]
