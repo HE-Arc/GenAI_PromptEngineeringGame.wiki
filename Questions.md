@@ -167,5 +167,5 @@ Générez cette image à l'aide d'un prompt.
 
 ### Graphique à obtenir
 
-<img width="800" height="780" alt="graphique_precipitations" src="https://github.com/user-attachments/assets/1d1ac6d1-53a7-448a-b210-5d40b5730502" />
+<img width="1000" height="780" alt="graphique_precipitations" src="https://github.com/user-attachments/assets/1d1ac6d1-53a7-448a-b210-5d40b5730502" />
 
