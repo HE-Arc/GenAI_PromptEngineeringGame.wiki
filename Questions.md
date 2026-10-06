@@ -143,3 +143,29 @@ Générez cette image à l'aide d'un prompt.
 
 <img width="1000" height="800" alt="trapeze" src="https://github.com/user-attachments/assets/34dab2ce-d7fd-43db-b69e-50a8966f7c2b" />
 
+
+## Question 10 : Générer un graphique à partir de données
+
+À partir des données ci-dessous, générez ce graphique à l'aide d'un prompt. Les données sont fictives.
+
+### Données fournies
+
+| Mois | Précipitations (mm) |
+| --- | --- |
+| Janvier | 68 |
+| Février | 61 |
+| Mars | 66 |
+| Avril | 72 |
+| Mai | 98 |
+| Juin | 104 |
+| Juillet | 96 |
+| Août | 102 |
+| Septembre | 88 |
+| Octobre | 82 |
+| Novembre | 79 |
+| Décembre | 81 |
+
+### Graphique à obtenir
+
+<img width="1800" height="1080" alt="graphique_precipitations" src="https://github.com/user-attachments/assets/1d1ac6d1-53a7-448a-b210-5d40b5730502" />
+
