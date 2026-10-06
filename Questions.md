@@ -141,4 +141,5 @@ Faites deviner à l'IA « Où est Charlie ? », sans donner le nom du jeu dans a
 
 Générez cette image à l'aide d'un prompt.
 
-&#91;image: Trapèze ABCD dans un repère gradué en centimètres, avec légende\]
+<img width="1600" height="1200" alt="trapeze" src="https://github.com/user-attachments/assets/34dab2ce-d7fd-43db-b69e-50a8966f7c2b" />
+
