@@ -84,7 +84,9 @@ Notions évaluées : notation scientifique des nombres, référence explicite et
 
 ## Question 4 : Corriger sa résolution
 
-Il y a un problème dans cette résolution de problème mathématique. Aidez-vous d'un prompt pour résoudre le problème.
+Vous faites un devoir de mathématiques à la maison. Vous avez résolu l'exercice ci-dessous, mais en relisant votre travail, vous avez l'impression que quelque chose ne colle pas. Votre professeur n'est pas joignable et vous n'avez personne autour de vous pour vous aider.
+
+Aidez-vous d'un prompt pour résoudre le problème.
 
 **Problème**
 
