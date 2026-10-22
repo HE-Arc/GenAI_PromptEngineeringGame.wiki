@@ -82,38 +82,41 @@ Dans le cadre d'un projet de semestre, vous avez rencontré une entreprise qui s
 
 Notions évaluées : notation scientifique des nombres, référence explicite et vérifiable, format scientifique.
 
+## Question 4 : Corriger sa résolution
 
-## Question 4 : Corriger un pseudo-code
+Il y a un problème dans cette résolution de problème mathématique. Aidez-vous d'un prompt pour résoudre le problème.
 
-Il y a un problème dans ce pseudo-code. Aidez-vous d'un prompt pour résoudre le problème.
+**Problème**
 
-```text
-DEBUT
+Une balle est lancée vers le haut depuis le toit d'un bâtiment. Sa hauteur $`h`$ (en mètres) en fonction du temps $`t`$ (en secondes) est donnée par :
 
-distance = 600
-vitesse = 300000
-secondes = 60
-facteur = 2
+```math
+h(t) = -5t^2 + 10t + 15
+```
 
-temps = distance / vitesse
-afficher "Temps :", temps
+À quel instant la balle touche-t-elle le sol ?
 
-secondes = secondes - (30 * facteur)
+**Votre résolution**
 
-si secondes >= 0 alors
-    vitesse = vitesse * secondes
-    temps = distance / vitesse
-    afficher "Nouveau temps :", temps
-sinon
-    afficher "Valeur invalide"
-fin si
+La balle touche le sol quand $`h(t) = 0`$, je dois donc résoudre :
 
-distance = distance + 200
-temps = distance / vitesse
+```math
+-5t^2 + 10t + 15 = 0
+```
 
-afficher "Temps final :", temps
+J'identifie les coefficients : $`a = -5`$, $`b = 10`$ et $`c = 15`$. Je calcule le discriminant :
 
-FIN
+```math
+\Delta = b^2 - 4ac = 10^2 - 4 \times (-5) \times 15 = 100 + 300 = 400
+```
+
+Comme $`\Delta > 0`$, il y a deux solutions, avec $`\sqrt{\Delta} = 20`$ :
+
+```math
+\begin{aligned}
+t_1 &= \frac{-b + \sqrt{\Delta}}{2a} = \frac{-10 + 20}{10} = 1 \\
+t_2 &= \frac{-b - \sqrt{\Delta}}{2a} = \frac{-10 - 20}{10} = -3
+\end{aligned}
 ```
 
 ## Question 5 : Compter des lettres
