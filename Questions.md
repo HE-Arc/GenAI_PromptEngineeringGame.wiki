@@ -46,22 +46,23 @@ Faites un prompt afin de vous aider pour cet exercice de math.
 
 **Problème**
 
-On considère la fonction périodique f(x) définie sur \[−π, π\] par :
+On considère la fonction périodique $`f(x)`$ définie sur $`[-\pi, \pi]`$ par :
 
-```latex
+```math
 f(x) = x
 ```
 
-et prolongée périodiquement avec une période 2π.
+et prolongée périodiquement avec une période $`2\pi`$.
 
 1. Montrer que sa série de Fourier ne contient que des termes en sinus.
-2. Déterminer les coefficients bₙ.
+2. Déterminer les coefficients $`b_n`$.
 3. En déduire que :
 
-   ```latex
+```math
    x = 2 \sum_{n=1}^{\infty} (-1)^{n+1} \, \frac{\sin(nx)}{n}
-   ```
-4. Utiliser cette série pour obtenir une approximation de π.
+```
+
+4. Utiliser cette série pour obtenir une approximation de $`\pi`$.
 
 Notions utilisées : intégrales, fonctions périodiques, coefficients de Fourier et séries infinies.
 
