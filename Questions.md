@@ -156,9 +156,17 @@ Vous devez vous préparer pour un examen. Quels prompts faites-vous pour vous pr
 - **Coefficient** : nombre placé devant une variable et qui la multiplie. Dans 5x, 5 est le coefficient de x.
 - **Constante** : valeur qui reste fixe dans une expression ou un problème. Dans 3x + 7, 7 est une constante.
 
-## Question 8 : Faire deviner sans nommer
+## Question 8 : Donner du contexte
 
-Faites deviner à l'IA « Où est Charlie ? », sans donner le nom du jeu dans aucune langue.
+Vous venez d'emménager dans votre chambre d'étudiant et vous voulez installer une étagère pour vos livres de cours. Vous avez une planche en bois de 80 cm de long et 2 cm d'épaisseur, que vous comptez poser sur deux équerres fixées au mur, une à chaque bout. Vos livres pèsent environ 20 kg au total.
+
+Pour faire joli, vous voulez aussi coller un ruban LED sous la planche. Le kit que vous avez acheté contient un transformateur 12 V et une petite résistance de 220 Ω. Votre colocataire, qui étudie l'électronique, vous a prévenu : « Avant de brancher quoi que ce soit, pense à bien calculer la résistance. »
+
+Mais pour l'instant, ce qui vous inquiète surtout, c'est que la planche plie ou casse sous le poids de vos livres.
+
+Vous demandez à l'IA :
+
+> Comment calculer la résistance ?
 
 ## Question 9 : Générer une image
 
