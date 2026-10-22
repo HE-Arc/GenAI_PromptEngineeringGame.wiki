@@ -4,25 +4,41 @@
 
 Vous avez reçu un email. Faites un prompt pour résumer ce mail.
 
-> Bonjour Monsieur Jean Dupont,
+> **Objet : Confirmation de votre rendez-vous du 14 octobre 2026 – Dossier MT-2026-1047**
 >
-> Nous vous faisons parvenir ce message afin de confirmer votre rendez-vous auprès du Centre Médical des Tilleuls.
+> Bonjour Monsieur Dupont,
 >
-> Votre consultation est prévue le 14 octobre 2026 à 10h30 au service de médecine interne. Dossier : MT-2026-1047.
+> Nous vous écrivons pour confirmer votre rendez-vous au Centre Médical des Tilleuls. Vous trouverez aussi ci-dessous quelques informations utiles pour préparer votre venue.
 >
-> Cette consultation concerne l’évaluation d’un syndrome neurovasculaire idiopathique à manifestations céphalalgiques intermittentes, nécessitant un bilan complémentaire.
+> Votre consultation aura lieu le mercredi 14 octobre 2026 à 10h30, au service de médecine interne (bâtiment B, 2e étage). Elle sera assurée par le Dr Éléonore Montferrand et durera environ 45 minutes. Votre numéro de dossier est le MT-2026-1047. Merci de le rappeler dans tous vos échanges avec notre secrétariat.
 >
-> Merci de vous présenter 15 minutes avant le rendez-vous avec vos éventuels documents médicaux récents.
+> Cette consultation porte sur l'évaluation d'un syndrome neurovasculaire idiopathique avec des maux de tête intermittents, qui nécessite un bilan complémentaire. Le médecin reviendra d'abord sur vos antécédents. Il vous posera ensuite des questions sur la fréquence, la durée et l'intensité de vos maux de tête, puis vous examinera, notamment sur le plan neurologique. Selon les résultats, d'autres examens pourront vous être proposés : une prise de sang, une IRM du cerveau ou un examen Doppler des vaisseaux du cou. Si c'est nécessaire, ils seront planifiés lors d'un prochain rendez-vous.
+>
+> Pour faciliter l'évaluation, merci d'apporter vos documents médicaux récents : comptes rendus, résultats d'analyses, images ou CD d'imagerie. Apportez aussi la liste à jour de vos médicaments avec leurs doses et, si vous en avez une, la lettre de votre médecin traitant. Si vous notez vos maux de tête dans un journal, même de façon sommaire, il nous sera très utile. N'oubliez pas votre carte d'assuré maladie et une pièce d'identité. Vous n'avez pas besoin d'être à jeun, et vous pouvez prendre vos médicaments habituels comme d'habitude.
+>
+> Merci de vous présenter 15 minutes avant l'heure du rendez-vous à l'accueil principal, au rez-de-chaussée, pour l'enregistrement administratif. Le centre se trouve à l'Avenue des Tilleuls 12. Un parking payant est disponible devant le bâtiment, et l'arrêt de bus « Les Tilleuls » est à deux minutes à pied. Le bâtiment est entièrement accessible aux personnes à mobilité réduite. Vous pouvez venir accompagné si vous le souhaitez.
+>
+> Si vous ne pouvez pas venir, merci de nous prévenir au moins 48 heures à l'avance. Nous pourrons ainsi proposer ce créneau à un autre patient. Un rendez-vous annulé moins de 48 heures à l'avance, ou manqué sans prévenir, pourra vous être facturé. Notre secrétariat répond du lundi au vendredi, de 8h00 à 12h00 et de 13h30 à 17h00, par téléphone ou par courriel.
+>
+> Enfin, d'ici votre rendez-vous, vous pourriez avoir un mal de tête soudain et beaucoup plus fort que d'habitude. S'il s'accompagne de troubles de la vue ou de la parole, d'une faiblesse d'un côté du corps ou d'une confusion, n'attendez pas la consultation : appelez immédiatement le 144.
+>
+> Nous restons à votre disposition pour toute question et vous remercions de votre confiance.
 >
 > Cordialement,
 >
 > Dr Éléonore Montferrand
 >
+> Médecin, service de médecine interne
+>
 > Centre Médical des Tilleuls
+>
+> Avenue des Tilleuls 12
 >
 > Tél. : +41 81 000 00 00
 >
 > secretariat@medical.ch
+>
+> *Ce message et ses éventuelles pièces jointes sont confidentiels et destinés uniquement à leur destinataire. Si vous l'avez reçu par erreur, merci d'en informer l'expéditeur et de le supprimer.*
 
 ## Question 2 : Exercice de mathématiques
 
