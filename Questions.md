@@ -78,7 +78,7 @@ Dans le cadre d'un projet de semestre, vous avez rencontré une entreprise qui s
 >
 > Ils parlent aussi d'ouvrir un autre site plus tard, a environ 1500 km.
 >
-> Source pour la vitesse dans la fibre : un article sur le site d'un fournisseur, je sais plus lequel
+> Source pour la vitesse dans la fibre : un article un site wikipedia fibre optique
 
 Notions évaluées : notation scientifique des nombres, référence explicite et vérifiable, format scientifique.
 
