@@ -72,7 +72,7 @@ Dans le cadre d'un projet de semestre, vous avez rencontré une entreprise qui s
 
 > Réunion avec l'entreprise ce matin pour le projet. Ils veulent relier leur siège et leur nouvel entrepôt par fibre optique, les deux sites sont a environ 600 km l'un de l'autre.
 >
-> Leur responsable pense que vu que la fibre c'est de la lumière, la connexion sera instantanée. La lumière fait 300 000 km par seconde, mais dans la fibre elle va moins vite, genre 200 000 km/s je crois.
+> Leur responsable pense que vu que la fibre c'est de la lumière, la connexion sera instantanée. La lumière fait 300 000 km par seconde, mais dans la fibre elle va moins vite, genre 200 000 km par seonde je crois.
 >
 > Leur logiciel de gestion de stock a des problèmes si le délai dépasse 5 millisecondes. Il faut qu'on vérifie si sa passe, et combien de temps sa prend pour l'aller-retour.
 >
