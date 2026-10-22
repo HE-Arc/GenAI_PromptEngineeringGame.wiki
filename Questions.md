@@ -44,7 +44,7 @@ Vous avez reçu un email. Faites un prompt pour résumer ce mail.
 
 Faites un prompt afin de vous aider pour cet exercice de math :
 
-### Problème
+**Problème**
 
 On considère la fonction périodique $`f(x)`$ définie sur $`[-\pi, \pi]`$ par :
 
