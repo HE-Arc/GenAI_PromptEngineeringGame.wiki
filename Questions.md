@@ -164,7 +164,7 @@ Pour faire joli, vous voulez aussi coller un ruban LED sous la planche. Le kit q
 
 Mais pour l'instant, ce qui vous inquiète surtout, c'est que la planche plie ou casse sous le poids de vos livres.
 
-Vous demandez à l'IA :
+Vous devez créer un prompt pour demander à l'IA :
 
 > Comment calculer la résistance ?
 
