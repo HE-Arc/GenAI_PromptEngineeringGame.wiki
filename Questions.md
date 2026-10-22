@@ -42,9 +42,9 @@ Vous avez reçu un email. Faites un prompt pour résumer ce mail.
 
 ## Question 2 : Exercice de mathématiques
 
-Faites un prompt afin de vous aider pour cet exercice de math.
+Faites un prompt afin de vous aider pour cet exercice de math :
 
-**Problème**
+### Problème
 
 On considère la fonction périodique $`f(x)`$ définie sur $`[-\pi, \pi]`$ par :
 
