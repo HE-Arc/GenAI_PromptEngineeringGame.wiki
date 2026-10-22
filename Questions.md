@@ -66,21 +66,22 @@ et prolongée périodiquement avec une période $`2\pi`$.
 
 Notions utilisées : intégrales, fonctions périodiques, coefficients de Fourier et séries infinies.
 
-## Question 3 : Reformuler pour un ingénieur
+## Question 3 : Rédiger comme un ingénieur
 
-Reformulez ce texte pour correspondre aux attentes d'un ingénieur.
+Dans le cadre d'un projet de semestre, vous avez rencontré une entreprise qui souhaite relier deux de ses sites par fibre optique. Pendant la réunion, vous avez pris les notes ci-dessous à la va-vite. Votre professeur vous demande maintenant de les transformer en une note technique claire, précise et vérifiable. Rédigez un prompt pour que l'IA vous aide à reformuler vos notes selon les standards attendus d'un ingénieur.
 
-> La lumiere va super vite, elle peut faire environ 300 000 kilometres en une seconde.
+> Réunion avec l'entreprise ce matin pour le projet. Ils veulent relier leur siège et leur nouvel entrepôt par fibre optique, les deux sites sont a environ 600 km l'un de l'autre.
 >
-> On veut savoir combien de temp elle met pour parcourir une certaine distance. Par exemple, si elle doit parcourir 600 kilometres entre deux villes.
+> Leur responsable pense que vu que la fibre c'est de la lumière, la connexion sera instantanée. La lumière fait 300 000 km par seconde, mais dans la fibre elle va moins vite, genre 200 000 km/s je crois.
 >
-> Vu que la lumiere très vite, le temp que sa prend est vraiment tres petit.
+> Leur logiciel de gestion de stock a des problèmes si le délai dépasse 5 millisecondes. Il faut qu'on vérifie si sa passe, et combien de temps sa prend pour l'aller-retour.
 >
-> Apres on peut essayer de calculer le temp exact et voir ce que sa donne si on augmente la distance.
+> Ils parlent aussi d'ouvrir un autre site plus tard, a environ 1500 km.
 >
-> Ref : Wikipédia, « Vitesse de la lumière »
+> Source pour la vitesse dans la fibre : un article sur le site d'un fournisseur, je sais plus lequel
 
-Notions : notation scientifique des nombres, référence plus explicite, format scientifique.
+Notions évaluées : notation scientifique des nombres, référence explicite et vérifiable, format scientifique.
+
 
 ## Question 4 : Corriger un pseudo-code
 
