@@ -12,3 +12,5 @@ les uns des autres.
   lesquels les questions sont classées, et le projet de banque qui en découle.
 - **[Code et installation](https://github.com/HE-Arc/GenAI_PromptEngineeringGame)** : le
   dépôt. `README.md` couvre le lancement, les règles d'une manche et les tests.
+
+[LES QUESTIONS](../Questions)
